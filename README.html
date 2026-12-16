@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evidence Timeline --- User Guide and Instruction Manual</title>
+    <style>
+        body {
+            font-family: Segoe UI, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1d2933;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f5f7f9;
+        }
+        h1, h2, h3 {
+            color: #17324d;
+        }
+        hr {
+            border: 0;
+            border-top: 1px solid #c9d4dc;
+            margin: 40px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+        }
+        th, td {
+            border: 1px solid #c9d4dc;
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #eef4f8;
+        }
+        pre {
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            font-family: monospace;
+            white-space: pre-wrap;
+        }
+        .disclaimer {
+            background-color: #fff4f4;
+            padding: 15px;
+            border-left: 5px solid #9a3d3d;
+            margin: 20px 0;
+        }
+        .checklist {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .checklist li::before {
+            content: "[ ] ";
+        }
+        .checklist li.done::before {
+            content: "[x] ";
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Evidence Timeline --- User Guide and Instruction Manual</h1>
+
+    <p><strong>Purpose:</strong> This guide explains how to use the Evidence Timeline application to organize military service history, service events, VA disability issues, supporting records, and a chronological evidence package.</p>
+
+    <div class="disclaimer">
+        <strong>Important Disclaimer:</strong> The application is a local organizational tool. It does not submit a VA claim, determine eligibility, establish a medical diagnosis, or replace advice from an accredited Veterans Service Officer (VSO), claims agent, or attorney.
+    </div>
+
+    <hr>
+
+    <h2>1. What the application does</h2>
+    <p>The application brings four related records together:</p>
+    <ol>
+        <li><strong>Service chronology (The Evidence Timeline):</strong> dates of service, duty stations, sea service, hazardous duty, medical events, rates/ratings, collateral duties, and proof files associated with those events.</li>
+        <li><strong>VA issue records (The Issue Tracker):</strong> one editable record for each injury, illness, condition, or other issue you want to document, including onset, symptoms, functional impact, service relationship, treatment, medication, and evidence links.</li>
+        <li><strong>Hazardous Exposure List (The Toxic Exposure Tracker):</strong> a single source list of all Potential exposures to hazardous materials or sources.</li>
+        <li><strong>VA SHA:</strong> the same questions on the actual VA SHA is here. You will eventually have to answer these questions during the VA process.</li>
+    </ol>
+    <p>Additionally, the application ties each of these records to factual documentation through the use of a <strong>Evidence PDF Library</strong> and references placed in each record.</p>
+
+    <p>A useful way to think about the application is:</p>
+    <ul>
+        <li>The <strong>Evidence Timeline</strong> answers: <em>Where was I, what was I doing, and what happened during my service?</em></li>
+        <li>The <strong>Issue and Toxic Exposure Trackers</strong> answer: <em>What is the condition, when did it begin, how does it affect me, what is its relationship to service, and what evidence supports the account?</em></li>
+        <li>The <strong>Evidence PDF Library references</strong> answer: <em>Where can I find the document that supports a particular event or field?</em></li>
+        <li>The <strong>VA SHA</strong> ties all of this together to something the VSO can use to help you submit your claim.</li>
+    </ul>
+
+    <p><strong>Treat this application as a living record that needs updated regularly as you learn more and gather more evidence.</strong></p>
+
+    <hr>
+
+    <h2>2. Before you begin</h2>
+    <h3>2.1 Gather your records</h3>
+    <p>You do not need every record before starting. Begin with what you have and add to it as you obtain more information.</p>
+    <p>Useful source material may include:</p>
+    <ul>
+        <li>DD-214s and other separation documents.</li>
+        <li>Service records and personnel history.</li>
+        <li>Orders, transfer records, evaluations, and qualification records.</li>
+        <li>Sea-service, deployment, duty-station, and hazardous-duty records.</li>
+        <li>Service treatment records and civilian medical records.</li>
+        <li>Imaging reports, test results, specialist notes, and operative reports.</li>
+        <li>Medication lists and treatment histories.</li>
+        <li>Profiles, limited-duty documentation, and accommodation records.</li>
+        <li>Statements from people who witnessed an event or observed symptoms.</li>
+        <li>Your own dated notes describing symptoms, limitations, and changes over time.</li>
+    </ul>
+    <p>Use the actual records as the authority for dates, names, and facts. If you are uncertain about a date, identify it as approximate in your notes rather than presenting a guess as exact.</p>
+
+    <h3>2.2 Create a stable evidence folder</h3>
+    <p>A practical folder structure makes it easier to maintain file links and find documents later. For example:</p>
+    <pre>
+VA-Evidence/
+├── 00-Service-Records/
+├── 01-Personnel-and-Orders/
+├── 02-Duty-Stations-and-Deployments/
+├── 03-Medical-Service-Records/
+├── 04-Post-Service-Medical/
+├── 05-Statements-and-Lay-Evidence/
+├── 06-Exposure-and-Hazard-Records/
+├── 07-Issue-Specific/
+│   ├── Ankle/
+│   ├── Hearing/
+│   └── Knee/
+└── 99-Exports-and-Backups/</pre>
+    <p>You can use a different structure. The important point is to keep the files in a location that will be easy to locate important files when building references or attempting to find them later on.</p>
+
+    <h3>2.3 Use descriptive file names</h3>
+    <p>Prefer names that explain what a document is and when it applies. For example:</p>
+    <pre>
+2014-06-12_Duty-Station-Orders.pdf
+2018-03_Service-Treatment-Record_Ankle.pdf
+2022-11-04_Orthopedic-Consult.pdf
+2024-02-15_Hearing-Test.pdf</pre>
+    <p>Avoid names such as <code>scan001.pdf</code>, <code>document-new.pdf</code>, or <code>final2.pdf</code> when a more descriptive name is possible.</p>
+    <p><strong>File Names are not changeable in the application and are displayed with there names in the final printed products, name them something unique and professional.</strong></p>
+
+    <hr>
+
+    <h2>3. Navigating the application</h2>
+    <h3>3.1 Main toolbar</h3>
+    <p>The toolbar is available at the top of the application.</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Control</th>
+                <th>What it does</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>+ New Issue</strong></td>
+                <td>Creates a blank issue record and opens its editor.</td>
+            </tr>
+            <tr>
+                <td><strong>Save Issue</strong></td>
+                <td>Explicitly saves the current issue data to this browser's local storage. The application also saves field changes automatically.</td>
+            </tr>
+            <tr>
+                <td><strong>Export JSON</strong></td>
+                <td>Downloads a backup containing the issue records and service timeline data. Use this regularly.</td>
+            </tr>
+            <tr>
+                <td><strong>Import JSON</strong></td>
+                <td>Loads a previously exported application backup. Importing replaces the currently loaded issue and timeline data with the contents of that backup.</td>
+            </tr>
+            <tr>
+                <td><strong>Clear All</strong></td>
+                <td>Deletes all issue records, timeline entries, exposure entries and VA SHA entries from the browser's local storage after confirmation. Do not use this as a routine cleanup tool.</td>
+            </tr>
+            <tr>
+                <td><strong>VA Form</strong></td>
+                <td>Opens the VA SHA form wizard for viewing and filling out.</td>
+            </tr>
+            <tr>
+                <td><strong>Toxic Exposures</strong></td>
+                <td>Opens the Toxic Exposures tracker.</td>
+            </tr>
+            <tr>
+                <td><strong>Evidence PDF Library</strong></td>
+                <td>Opens the Evidence PDF Library For tracking PDFs used as proof in your record.</td>
+            </tr>
+            <tr>
+                <td><strong>Backup (ZIP + PDFs)</strong></td>
+                <td>Exports all PDF files and your record data into a ZIP file for later recovery.</td>
+            </tr>
+            <tr>
+                <td><strong>Restore ZIP</strong></td>
+                <td>Inports a ZIP file in the format previously exported by this program.</td>
+            </tr>
+            <tr>
+                <td><strong>Manage Service Timeline</strong></td>
+                <td>Opens the service entry/exit dates, event list, and timeline proof-file manager.</td>
+            </tr>
+            <tr>
+                <td><strong>Export Timeline</strong></td>
+                <td>Opens the browser print dialog for the timeline only.</td>
+            </tr>
+            <tr>
+                <td><strong>Export Issue List</strong></td>
+                <td>Opens the print dialog for a concise summary of all issue records.</td>
+            </tr>
+            <tr>
+                <td><strong>Export Selected Issue</strong></td>
+                <td>Prints the currently selected issue as a display copy. It is enabled only when an issue is open.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p>The application displays a reminder that changes are saved automatically in the current browser.</p>
+
+    <h3>3.2 Main tabs</h3>
+    <ul>
+        <li><strong>Evidence Timeline:</strong> displays the master chronology.</li>
+        <li><strong>Issue Tracker / Evidence:</strong> displays the issue list and the editor for the selected issue.</li>
+        <li><strong>Toxic Exposures:</strong> displays the toxic exposure list.</li>
+    </ul>
+
+    <h3>3.3 Issue list and search</h3>
+    <p>The left-hand panel lists the issue records you have created. Select an issue to open it. Use the search box above the list to filter by the issue name, issue category, or body location.</p>
+    <p>The color of an issue card is a rough visual indicator based on whether key sections have proof documents attached to them. It is not a VA rating, probability of approval, or official assessment of claim strength.</p>
+    <p>Use the delete control on an issue card only when you intend to remove that issue record. Export a JSON backup before deleting records.</p>
+
+    <hr>
+
+    <h2>4. Building your service timeline</h2>
+    <h3>4.1 Set your service dates</h3>
+    <ol>
+        <li>Select <strong>Manage Service Timeline</strong>.</li>
+        <li>Enter your <strong>Service Entry Date</strong>.</li>
+        <li>Enter your <strong>Service Exit Date</strong>.</li>
+        <li>Add your service events.</li>
+        <li>Select <strong>Save Timeline</strong>.</li>
+    </ol>
+    <p>The service entry date anchors the main timeline when it is available. The service exit date is shown as a marker. If you have recorded events after the service exit date, the displayed timeline extends to include those later events; the exit marker remains at the actual exit date.</p>
+
+    <h3>4.2 Add a service event</h3>
+    <ol>
+        <li>Open <strong>Manage Service Timeline</strong>.</li>
+        <li>Select <strong>+ Add Event</strong>.</li>
+        <li>Click the new event row to edit it.</li>
+        <li>Enter a clear event name.</li>
+        <li>Choose the event type.</li>
+        <li>Enter the start date and end date.</li>
+        <li>If the event type is <strong>MOS/COLLATORAL/Rate</strong>, select the relevant code from the code list.</li>
+        <li>Select <strong>Save Timeline</strong> when you are finished.</li>
+    </ol>
+    <p>The current event types are:</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Event type</th>
+                <th>Typical use</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Sea Service Time</strong></td>
+                <td>A period assigned to a ship or other sea-service activity.</td>
+            </tr>
+            <tr>
+                <td><strong>Hazardous Duty time</strong></td>
+                <td>A period of hazardous duty or a specific hazardous assignment.</td>
+            </tr>
+            <tr>
+                <td><strong>Duty Station</strong></td>
+                <td>A shore command, installation, or other duty assignment.</td>
+            </tr>
+            <tr>
+                <td><strong>Medicine</strong></td>
+                <td>A medical event or period of treatment that belongs in the service chronology.</td>
+            </tr>
+            <tr>
+                <td><strong>MOS/COLLATORAL/Rate</strong></td>
+                <td>A Navy rating, officer code, qualification, watch, NEC-like entry, or collateral duty represented in the code list.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>4.3 Edit or remove a service event</h3>
+    <ul>
+        <li>Click an event row to open its editable controls.</li>
+        <li>Change its name, type, dates, or selected code.</li>
+        <li>Click the row again to close its editor.</li>
+        <li>Do not worry if the form fields scroll to the right past the row, just input as necessary and continue.</li>
+        <li>Use the delete control only when you intend to remove that event.</li>
+        <li>Select <strong>Save Timeline</strong> to save the service entry/exit dates and event changes.</li>
+    </ul>
+
+    <h3>4.4 Add proof files to a timeline event</h3>
+    <p>Timeline proof files are managed separately from issue proof files.</p>
+
+    <h4>Part 1: Add PDF to library</h4>
+    <ol>
+        <li>Click top menu option labeled <strong>Evidence PDF Library</strong>.</li>
+        <li>Click <strong>+ Add PDF</strong> and select your file to add it to the list.</li>
+        <li>Repeat until all reference documents are added.</li>
+    </ol>
+
+    <h4>Part 2: Add Timeline Reference to Evidence PDF Library</h4>
+    <ol>
+        <li>Open <strong>Manage Service Timeline</strong>.</li>
+        <li>Add the service event first, if it does not already exist.</li>
+        <li>In <strong>Timeline Evidence Files</strong>, select <strong>+ File Reference</strong>.</li>
+        <li>In <strong>Select Evidence PDF</strong>, select the reference PDF from the drop down list.</li>
+        <li>In the <strong>What does this document prove?</strong> field, enter a short description of what the reference file is proving (i.e. Proves I was at each of my listed duty stations.)</li>
+        <li>In the event dropdown, select the specific event the file supports. Use <strong>General</strong> only if it is a file used in many referenced events (i.e. your NSIPS History of Assignments or PERSTEMPO report). This is so that it will only print out once in the final timeline print out.</li>
+        <li>Enter the page numbers applicable to this proof. <em>Note</em> this is required.</li>
+        <li>Enter any Optional notes which may help a reviewer identify this proof. This is where you can reference URLs for websites.</li>
+        <li>Select <strong>Save Timeline</strong>.</li>
+    </ol>
+
+    <hr>
+
+    <h2>5. Creating and documenting VA issues</h2>
+    <p>Create a separate issue record for each condition or issue you want to track.</p>
+
+    <h3>Section 1 --- Summary of the injury/issue details</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Field ID</th>
+                <th>Field</th>
+                <th>What to enter</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>1</strong></td>
+                <td>Body location</td>
+                <td>Select the affected body region.</td>
+            </tr>
+            <tr>
+                <td><strong>2</strong></td>
+                <td>Issue category</td>
+                <td>Select the broad category that best describes the issue.</td>
+            </tr>
+            <tr>
+                <td><strong>3</strong></td>
+                <td>Issue / condition</td>
+                <td>Give the issue a clear, specific name (e.g., <code>Left ankle arthritis and loss of motion</code>).</td>
+            </tr>
+            <tr>
+                <td><strong>4</strong></td>
+                <td>Laterality / side</td>
+                <td>Enter left, right, bilateral, or another useful description.</td>
+            </tr>
+            <tr>
+                <td><strong>5</strong></td>
+                <td>Date of injury / onset</td>
+                <td>Enter the date the injury occurred or symptoms first began. This date drives the timeline cross-reference in Field 18's section.</td>
+            </tr>
+            <tr>
+                <td><strong>6</strong></td>
+                <td>Current diagnosis (if known)</td>
+                <td>Enter the current diagnosis when known. If it has not been diagnosed, do not invent one.</td>
+            </tr>
+            <tr>
+                <td><strong>7</strong></td>
+                <td>What happened in service?</td>
+                <td>Describe the injury, event, illness, exposure, or circumstances. Include where and when it happened, who was involved, and what you remember.</td>
+            </tr>
+            <tr>
+                <td><strong>8</strong></td>
+                <td>Onset and progression</td>
+                <td>Explain when symptoms began, whether onset was sudden or gradual, and how the issue changed over time.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Section 2 --- Functional impact</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Field ID</th>
+                <th>Field</th>
+                <th>What to enter</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>9</strong></td>
+                <td>Current symptoms and functional impact</td>
+                <td>Describe symptoms, frequency, severity, triggers, and limitations in ordinary activities.</td>
+            </tr>
+            <tr>
+                <td><strong>10--17</strong></td>
+                <td>Impact Assessment</td>
+                <td>Rate pain, functionality, work performance, and quality of life on a 0--10 scale for a typical good day and bad day.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Section 3 --- Service Connection Theory</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Field ID</th>
+                <th>Field</th>
+                <th>What to enter</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>18</strong></td>
+                <td>Relevant service period</td>
+                <td>Identify the service period, deployment, ship, command, duty station, or assignment relevant to the issue.</td>
+            </tr>
+            <tr>
+                <td><strong>19</strong></td>
+                <td>Claim theory</td>
+                <td>Select the theory that appears relevant: direct, aggravation of a pre-service condition, secondary, presumptive, or other/needs review.</td>
+            </tr>
+            <tr>
+                <td><strong>28</strong></td>
+                <td>Condition this issue is secondary to</td>
+                <td>When Field 19 is set to <strong>Secondary service connection</strong>, select the existing issue that represents the service-connected condition alleged to have caused or aggravated this one. This field is disabled for other claim theories.</td>
+            </tr>
+            <tr>
+                <td><strong>20</strong></td>
+                <td>Nexus / medical opinion notes</td>
+                <td>Record relevant medical opinions or clinician statements about the relationship between service and the condition.</td>
+            </tr>
+            <tr>
+                <td><strong>21</strong></td>
+                <td>Presumptive basis / exposure notes</td>
+                <td>If applicable, record the possible presumption or exposure and the facts that may qualify.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Section 4 --- Follow up care and medication</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Field ID</th>
+                <th>Field</th>
+                <th>What to enter</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>22</strong></td>
+                <td>Treatment during service</td>
+                <td>Record sick call, clinic visits, hospital care, profiles, procedures, or other in-service treatment.</td>
+            </tr>
+            <tr>
+                <td><strong>23</strong></td>
+                <td>Follow-up care and continuity after service</td>
+                <td>Record post-service continuity after appointments, referrals, therapy, procedures, ongoing treatment, and recurring symptoms.</td>
+            </tr>
+            <tr>
+                <td><strong>24</strong></td>
+                <td>Medications and treatment related to this issue</td>
+                <td>List medication names, approximate dates, dosage if known, whether they helped, and any side effects.</td>
+            </tr>
+            <tr>
+                <td><strong>25</strong></td>
+                <td>Doctor's appointment scheduled?</td>
+                <td>Check the box if an appointment is scheduled.</td>
+            </tr>
+            <tr>
+                <td><strong>26</strong></td>
+                <td>Date of doctor's appointment</td>
+                <td>Enter the scheduled appointment date.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Section 5 --- Miscellaneous</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Field ID</th>
+                <th>Field</th>
+                <th>What to enter</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>27</strong></td>
+                <td>Additional notes</td>
+                <td>Add relevant details that do not fit naturally into the earlier fields.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <h2>6. Understanding the Evidence Checklist</h2>
+    <p>Each issue's fields are broken into sections described earlier. These sections are logically linked for similar fields of each issue.</p>
+    <p>Each section has a mark to the top right of it. It is either a red X or a green checkmark. As you associate supporting evidence to each section, the mark will change from an X to a checkmark. The color coding on the left side list is dependent only on how many sections of an issue have supporting evidence.</p>
+    <ul>
+        <li>0 sections with supporting evidence = red</li>
+        <li>1-2 sections with supporting evidence = Yellow</li>
+        <li>3-5 sections with supporting evidence = Green</li>
+    </ul>
+
+    <hr>
+
+    <h2>7. Attaching proof files to issue fields</h2>
+    <p>Issue evidence is managed in the exact same manner as the evidence for the timeline events.</p>
+
+    <h3>7.2 Example issue-file associations</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Document</th>
+                <th>Suggested field association</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Current diagnostic report</td>
+                <td>Field 6 --- Current diagnosis</td>
+            </tr>
+            <tr>
+                <td>Service treatment record describing Field 7</td>
+                <td>Field 7 --- What happened in the injury service?</td>
+            </tr>
+            <tr>
+                <td>Statement describing when symptoms began</td>
+                <td>Field 8 --- Onset and progression</td>
+            </tr>
+            <tr>
+                <td>Medical opinion connecting the condition to service</td>
+                <td>Field 20 --- Nexus / medical opinion notes</td>
+            </tr>
+            <tr>
+                <td>Post-service treatment record</td>
+                <td>Field 23 --- Follow-up care and continuity</td>
+            </tr>
+            <tr>
+                <td>Medication history</td>
+                <td>Field 24 --- Medications and treatment</td>
+            </tr>
+            <tr>
+                <td>Lay statement describing symptoms/limitations</td>
+                <td>Field 9 --- Current symptoms and limitations functional impact, or the relevant evidence prompt</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>7.3 File paths and browser limitations</h3>
+    <p>The optional notes may be used to supply links to files either locally or online.</p>
+    <pre>file:///C:/Users/YourName/Documents/VA-Evidence/2022-11-04_Orthopedic-Consult.pdf</pre>
+    <pre>https://example.org/records/document.pdf</pre>
+
+    <hr>
+
+    <h2>8. Using the Navy rate, job-code, and collateral-duty list</h2>
+    <p>When you add a timeline event and choose <strong>MOS/COLLATORAL/Rate</strong>, the editor provides a dropdown populated from the JavaScript array named:</p>
+    <pre>const NAVY_JOB_CODES = [</pre>
+
+    <h3>8.1 Add a new entry</h3>
+    <ol>
+        <li>Make a backup copy of the HTML application before editing it.</li>
+        <li>Open the HTML file in a code editor such as Visual Studio Code or Notepad++.</li>
+        <li>Search for <code>const NAVY_JOB_CODES = [</code>.</li>
+        <li>Find the end of the array, immediately before its closing <code>];</code>.</li>
+        <li>Add a comma after the previous object if it does not already have one.</li>
+        <li>Add a new object using the same property names and syntax.</li>
+        <li>Save the HTML file.</li>
+        <li>Open the updated HTML file in the browser and test the new dropdown entry by creating a MOS/COLLATORAL/Rate event.</li>
+    </ol>
+
+    <hr>
+
+    <h2>9. Toxic Exposure Register</h2>
+    <p>The toxic exposure register is used as a way to store exposure to toxic materials throughout your career in a singular place. For supporting evidence to Toxic Exposures, please use the timeline file references.</p>
+
+    <hr>
+
+    <h2>10. Printing and exporting</h2>
+    <h3>10.1 Export Timeline</h3>
+    <p>Select <strong>Export Timeline</strong> to open the browser print dialog with the master timeline. Use the browser's print destination to print a paper copy or save it as a PDF.</p>
+
+    <h3>10.2 Export Issue List</h3>
+    <p>Select <strong>Export Issue List</strong> to print the VA SHA followed by a concise summary of all issues.</p>
+
+    <h3>10.3 Export Selected Issue</h3>
+    <ol>
+        <li>Open <strong>Issue Tracker / Evidence</strong>.</li>
+        <li>Select the issue you want to print.</li>
+        <li>Select <strong>Export Selected Issue</strong>.</li>
+        <li>Review the print preview.</li>
+        <li>Print or save as PDF.</li>
+    </ol>
+
+    <h3>9.4 Export JSON --- your working backup</h3>
+    <p>Use <strong>Export JSON</strong> to download a data backup. It includes the issue records and the service timeline data.</p>
+
+    <h3>9.5 Import JSON</h3>
+    <p>Use <strong>Import JSON</strong> to restore a previously exported backup.</p>
+
+    <hr>
+
+    <h2>10. A recommended workflow for building a complete record</h2>
+    <ol>
+        <li><strong>Establish the service chronology:</strong> Enter dates, duty stations, ships, and hazardous-duty periods.</li>
+        <li><strong>Create one issue record per condition:</strong> Give each issue a specific name and describe progression.</li>
+        <li><strong>Document functional impact:</strong> Complete sliders for Good/Bad days.</li>
+        <li><strong>Connect the issue to service:</strong> Identify relevant ship/command and theory.</li>
+        <li><strong>Document treatment and continuity:</strong> List medications and ongoing care.</li>
+        <li><strong>Review the Evidence Checklist:</strong> Ensure all fields have descriptions and references.</li>
+        <li><strong>Export and review:</strong> Generate your final printouts and JSON backup.</li>
+    </ol>
+
+    <hr>
+
+    <h2>11. Data safety, privacy, and troubleshooting</h2>
+    <h3>11.1 Where the data is stored</h3>
+    <p>The application is designed to run locally in your browser. It uses browser local storage for issue and timeline data.</p>
+
+    <h3>11.2 Protect your records</h3>
+    <ul>
+        <li>Export JSON backups regularly.</li>
+        <li>Back up the actual evidence folder separately.</li>
+        <li>Do not rely on browser local storage as the only copy.</li>
+    </ul>
+
+    <hr>
+
+    <h2>12. Evidence organization principles</h2>
+    <ul>
+        <li><strong>Be factual:</strong> distinguish personal recollection, a medical opinion, and an official record.</li>
+        <li><strong>Be chronological:</strong> use dates and explain uncertainty.</li>
+        <li><strong>Be specific:</strong> identify the ship, command, duty station, event, treatment, or activity when known.</li>
+        <li><strong>Connect evidence to a purpose:</strong> explain what each document supports rather than attaching files without context.</li>
+        <li><strong>Record both good and bad days:</strong> describe the range of functional impact accurately.</li>
+    </ul>
+
+    <hr>
+
+    <h2>13. Quick-reference checklist</h2>
+    <h3>Initial setup</h3>
+    <ul class="checklist">
+        <li>Create a stable evidence folder.</li>
+        <li>Enter service entry and exit dates.</li>
+        <li>Add major duty stations, ships, sea-service, and hazardous-duty periods.</li>
+        <li>Attach proof files to the appropriate timeline events.</li>
+        <li>Export a JSON backup.</li>
+    </ul>
+
+    <h3>For each issue</h3>
+    <ul class="checklist">
+        <li>Create a separate issue record.</li>
+        <li>Complete Fields 1--8.</li>
+        <li>Complete Field 9 and sliders 10--17.</li>
+        <li>Complete Fields 18--21 (and Field 28 if secondary).</li>
+        <li>Complete Fields 22--26.</li>
+        <li>Review Field 27 and confirm the Field 28 relationship, if used.</li>
+        <li>Add evidence-file links and assign them to the appropriate fields.</li>
+        <li>Review the Evidence Checklist.</li>
+        <li>Export the selected issue for review.</li>
+    </ul>
+
+    <p><em>This manual describes the application interface and code structure in the integrated Evidence Timeline HTML file inspected for this guide, including the Field 19 / Field 28 secondary-condition relationship and issue-list grouping. Interface details and source-code line numbers may change in later versions. Always verify current VA requirements and seek assistance from an accredited representative for claim-specific advice.</em></p>
+
+    <hr>
+
+    <h1>Risk Analysis Report: VA-Service-Tracker.html</h1>
+    <h2>Development Credits</h2>
+    <p><strong>Original Code Generation:</strong> Created using the QWEN3.8 model.</p>
+    <p><strong>Additional Scripting:</strong> Enhanced by ChatGPT 4.</p>
+    <p><strong>Manual Refinement:</strong> Edited and debugged by Thomas Lothridge to fix bugs and implement additional functionality.</p>
+    <p><strong>Security Analysis:</strong> Conducted by Gemma-4-12b-heritic-abliterated Locally Uncensored model.</p>
+
+    <hr>
+
+    <h2>Executive Summary</h2>
+    <p>The file <code>VA-Service-Tracker.html</code> was analyzed for security threats, backdoors, AI signatures, and exploitable vulnerabilities. The application is a client-side "Local-only" tool designed to manage VA service connection evidence. Because the application does not communicate with any external servers (no network requests), the risk profile is significantly lower than that of a web-based application.</p>
+
+    <h2>Malware and Backdoor Analysis</h2>
+    <p><strong>Status: No Malicious Activity Detected.</strong></p>
+    <ul>
+        <li><strong>Network Requests:</strong> The script contains no <code>fetch</code>, <code>XMLHttpRequest</code>, or external API calls. Data remains within the user's browser environment.</li>
+        <li><strong>Obfuscation:</strong> There is no evidence of packed, encrypted, or intentionally obfuscated code designed to hide malicious payloads.</li>
+        <li><strong>Backdoors:</strong> No unauthorized remote access points or "phone-home" mechanisms were identified.</li>
+    </ul>
+
+    <h2>AI Signatures</h2>
+    <p><strong>Status: High Confidence AI Influence.</strong></p>
+    <ol>
+        <li><strong>Modular Structure:</strong> The use of extensive, well-documented constants (e.g., <code>NAVY_JOB_CODES</code>, <code>FIELD_GUIDANCE</code>) is typical of AI-generated architectural scaffolding.</li>
+        <li><strong>Template Literals:</strong> The UI logic relies heavily on template literals to inject HTML into the DOM, a common pattern suggested by modern LLMs for single-file applications.</li>
+        <li><strong>Defensive Programming:</strong> The inclusion of specific sanitization functions (<code>esc()</code> and <code>attr()</code>) mirrors standard AI recommendations for preventing basic XSS in data-entry forms.</li>
+    </ol>
+
+    <h2>Vulnerability Assessment</h2>
+    <h3>1. Local Storage Data Exposure</h3>
+    <p><strong>Description:</strong> The tool uses <code>localStorage</code> to persist user data. While this protects against remote server-side attacks, any other script running on the same origin (domain) can read this data.</p>
+    <p><strong>Risk Level:</strong> Low/Medium.</p>
+
+    <h3>2. Cross-Site Scripting (XSS) Risk</h3>
+    <p><strong>Description:</strong> The application uses manual sanitization to handle user input. While it covers basic characters, complex or nested payloads could potentially bypass the <code>esc()</code> function if a malicious JSON file is imported.</p>
+    <p><strong>Risk Level:</strong> Low.</p>
+
+    <h2>Exploitability Matrix</h2>
+    <h3>AI Agent Exploitation</h3>
+    <p><strong>Likelihood:</strong> Very Low.</p>
+    <p><strong>Description:</strong> An AI agent would require direct access to your local browser session or operating system permissions to extract data from the <code>localStorage</code> of a local file. Without such access, it cannot interact with the tracker.</p>
+
+    <h3>Script Kiddy Exploitation</h3>
+    <p><strong>Likelihood:</strong> Low/Medium.</p>
+    <p><strong>Description:</strong> A script kiddy could attempt social engineering by providing you with a "malicious" JSON import file. If that file contains an XSS payload that bypasses the internal sanitization, it could execute code in your browser context.</p>
+
+    <h3>Professional Hacker Exploitation</h3>
+    <p><strong>Likelihood:</strong> Low.</p>
+    <p><strong>Description:</strong> Because there is no backend server to breach, a professional hacker would have to rely on local machine compromise (malware/keyloggers) or highly sophisticated side-channel attacks to access the data stored in your browser's local storage.</p>
+
+</body>
+</html>
