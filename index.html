@@ -208,15 +208,7 @@ input[type=range]{width:100%;cursor:pointer}
 <div class="toolbar">
 <button class="primary" onclick="newIssue()">+ New Issue</button><button onclick="saveCurrent()">Save Issue</button><button onclick="exportJSON()">Export JSON</button>
 <label class="fileBtn">Import JSON<input id="importFile" type="file" accept=".json,application/json" onchange="importJSON(event)"></label>
-<button onclick="clearAll()" class="danger">Clear All</button><button onclick="openShaWizard()">VA Form</button><button onclick="openExposureManager()">Toxic Exposures</button><button onclick="openEvidenceLibrary()">Evidence PDF Library</button><button onclick="exportEvidenceZip()">Backup (ZIP + PDFs)</button><label class="fileBtn">Restore ZIP<input id="restoreEvidenceZip" type="file" accept=".zip,application/zip" onchange="restoreEvidenceZip(event)"></label><button onclick="openTimelineModal()">Manage Service Timeline</button><button onclick="exportTimelinePrint()">Export Timeline</button><button onclick="exportIssueListPrint()">Export Issue List</button><button id="exportSelectedIssueBtn" onclick="exportSelectedIssuePrint()" disabled>Export Selected Issue</button>					<div
-						class="fileBtn"
-					>
-						<a
-							href="https://buymeacoffee.com/toomuchdad"
-						>
-							☕ Please Buy This Ol' Mustang a Coffee - Tom Lothridge
-						</a>
-					</div>
+<button onclick="clearAll()" class="danger">Clear All</button><button onclick="openShaWizard()">VA Form</button><button onclick="openExposureManager()">Toxic Exposures</button><button onclick="openEvidenceLibrary()">Evidence PDF Library</button><button onclick="exportEvidenceZip()">Backup (ZIP + PDFs)</button><label class="fileBtn">Restore ZIP<input id="restoreEvidenceZip" type="file" accept=".zip,application/zip" onchange="restoreEvidenceZip(event)"></label><button onclick="openTimelineModal()">Manage Service Timeline</button><button onclick="exportTimelinePrint()">Export Timeline</button><button onclick="exportIssueListPrint()">Export Issue List</button><button id="exportSelectedIssueBtn" onclick="exportSelectedIssuePrint()" disabled>Export Selected Issue</button> <div class="fileBtn">☕ <a href="https://buymeacoffee.com/toomuchdad">Please Buy This Ol' Mustang a Coffee - Tom Lothridge</a></div> <div class="fileBtn"><a href="/README.html"> Read Me </a> </div>
 <span style="margin-left:auto;color:var(--muted);font-size:12px">PDFs are stored locally in this browser. Export ZIP backups regularly.</span></div>
 <div class="tabs"><button id="timelineTab" class="active" onclick="showView('timeline')">Evidence Timeline</button><button id="editorTab" onclick="showView('editor')">Issue Tracker / Evidence</button></div>
 <div id="timelineModal">
